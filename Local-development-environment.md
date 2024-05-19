@@ -1,4 +1,4 @@
-# How to run and build relaymaryland.com locally
+# Setting up a local development environment
 
 ## System dependencies
 
