@@ -2,8 +2,8 @@
 
 ## Posts
 
-- News posts, added to src/content/news/*.md
-- Calendar posts, added to src/content/calendar/*.yml
+- News posts, added to src/content/news/*.md, see the [News posts wiki page](https://github.com/Relay-Maryland/relaymaryland.com/wiki/News-posts)
+- Calendar posts, added to src/content/calendar/*.yml, see the [Caledar posts wiki page](https://github.com/Relay-Maryland/relaymaryland.com/wiki/Calendar-posts)
 
 ## Pages
 
