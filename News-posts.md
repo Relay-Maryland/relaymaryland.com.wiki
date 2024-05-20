@@ -27,7 +27,7 @@ Since news posts are added to src/content/news, all images featured in news post
 
 ```md
 ---
-date: 2024-03-01
+pub_date: 2024-03-01
 title: Petition Signing
 blurb: We invite you to sign a Petition opposing CZMP 1-008 & 1-009
 ---
