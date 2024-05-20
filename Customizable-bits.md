@@ -19,7 +19,10 @@ Source files that end in .mdx are markdown-like but have extra capabilities, lik
 - Home page "Hero" section (src/data/homepage/hero.md)
 - Home page "About Relay" section (src/data/homepage/about-relay.md)
 
-## Data
+## Latest newsletter
 
-- Newsletter, link to the latest newsletter (src/data/latest-newsletter.json)
-- RIA contact info (src/data/contact.json)
+- Link to the latest newsletter PDF on Google Drive (src/data/latest-newsletter.json)
+
+## RIA contact info
+
+- Contact info including email, mailing address, and social media links (src/data/contact.json)
